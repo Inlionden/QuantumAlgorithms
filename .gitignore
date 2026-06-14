@@ -1,0 +1,37 @@
+# ─── SECRETS — never commit these ───────────────────────────────
+.env
+.env.*
+!.env.example
+apikey*.json
+*apikey*.json
+*.key
+*credentials*.json
+
+# ─── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+ENV/
+
+# ─── Jupyter ────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── Qiskit / IBM runtime cache ─────────────────────────────────
+.qiskit/
+
+# ─── IDE / OS ───────────────────────────────────────────────────
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
